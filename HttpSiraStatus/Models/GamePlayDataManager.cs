@@ -1,4 +1,4 @@
-using HarmonyLib;
+﻿using HarmonyLib;
 using HttpSiraStatus.Configuration;
 using HttpSiraStatus.Enums;
 using HttpSiraStatus.Extentions;
