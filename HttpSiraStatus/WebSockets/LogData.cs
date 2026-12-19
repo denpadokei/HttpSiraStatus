@@ -109,7 +109,7 @@ namespace HttpSiraStatus.WebSockets
             var method = this.Caller.GetMethod();
             var type = method.DeclaringType;
 #if DEBUG
-      var num = _caller.GetFileLineNumber ();
+      var num = this.Caller.GetFileLineNumber();
       var caller = String.Format ("{0}.{1}:{2}", type.Name, method.Name, num);
 #else
             var caller = string.Format("{0}.{1}", type.Name, method.Name);

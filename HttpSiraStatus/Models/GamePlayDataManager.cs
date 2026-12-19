@@ -625,7 +625,7 @@ namespace HttpSiraStatus.Models
             //var diff = this._gameplayCoreSceneSetupData..difficultyBeatmap;
             var beatmapKey = this._gameplayCoreSceneSetupData.beatmapKey;
             var level = this._gameplayCoreSceneSetupData.beatmapLevel;
-            var beatmapData = level.GetDifficultyBeatmapData(beatmapKey.beatmapCharacteristic, beatmapKey.difficulty);
+            var beatmapData = level.GetDifficultyBeatmapData(beatmapKey);
 
             this._gameplayModifiers = this._gameplayCoreSceneSetupData.gameplayModifiers;
             var playerSettings = this._gameplayCoreSceneSetupData.playerSpecificSettings;
@@ -657,7 +657,7 @@ namespace HttpSiraStatus.Models
             this._gameStatus.paused = 0;
             this._gameStatus.difficulty = beatmapKey.difficulty.Name();
             this._gameStatus.difficultyEnum = Enum.GetName(typeof(BeatmapDifficulty), beatmapKey.difficulty);
-            this._gameStatus.characteristic = beatmapKey.beatmapCharacteristic.serializedName;
+            this._gameStatus.characteristic = beatmapKey.characteristic.SerializedName();
             //var beatmapData = await beatmapData.GetBeatmapDataBasicInfoAsync().ConfigureAwait(true);
             this._gameStatus.notesCount = beatmapData.notesCount;
             this._gameStatus.bombsCount = beatmapData.bombsCount;

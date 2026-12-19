@@ -4,7 +4,7 @@
 
 A Beat Saber mod that publishes the current game state (beatmap details, score, note cuts and so on) over HTTP and
 WebSocket. Upstream is [opl-/beatsaber-http-status](https://github.com/opl-/beatsaber-http-status); this fork is currently
-maintained for Beat Saber 1.41.1. The mod shows nothing in game — it is meant to be read by external tools and stream
+maintained for Beat Saber 1.47.0. The mod shows nothing in game — it is meant to be read by external tools and stream
 overlays.
 
 ## Features
@@ -20,14 +20,14 @@ overlays.
 
 | Item | Details |
 | --- | --- |
-| Beat Saber | 1.41.1 |
-| Dependencies | BSIPA 4.3.5 or later / SiraUtil 3.1.12 or later |
+| Beat Saber | 1.47.0 |
+| Dependencies | BSIPA 4.3.8 or later / SiraUtil 3.5.1 or later |
 
 ## Installation
 
-1. Set Beat Saber to 1.41.1 (a version manager such as BSManager is recommended)
+1. Set Beat Saber to 1.47.0 (a version manager such as BSManager is recommended)
 2. Install BSIPA and the dependencies listed above
-3. Download `HttpSiraStatus-15.0.0-bs1.41.1.zip` from [Releases](https://github.com/denpadokei/HttpSiraStatus/releases) and copy its `Plugins` folder over the game folder
+3. Download `HttpSiraStatus-16.0.0-bs1.47.0.zip` from [Releases](https://github.com/denpadokei/HttpSiraStatus/releases) and copy its `Plugins` folder over the game folder
 
 ## Usage
 
@@ -51,8 +51,8 @@ Every WebSocket message has an `event` name, a `time` in UNIX milliseconds, and 
   "time": 1700000000000,
   "status": {
     "game": {
-      "pluginVersion": "15.0.0",
-      "gameVersion": "1.41.1",
+      "pluginVersion": "16.0.0",
+      "gameVersion": "1.47.0",
       "scene": "Song",
       "mode": "SoloStandard"
     }

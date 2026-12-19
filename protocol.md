@@ -1,7 +1,7 @@
 # Beat Saber HTTP Status protocol
 
 This document describes the protocol implemented by HttpSiraStatus, the fork of
-[opl-/beatsaber-http-status](https://github.com/opl-/beatsaber-http-status) maintained for Beat Saber 1.41.1.
+[opl-/beatsaber-http-status](https://github.com/opl-/beatsaber-http-status) maintained for Beat Saber 1.47.0.
 
 Everything below was checked against the code in this repository. If a consumer relies on the upstream document, note the
 fork-specific fields marked **fork**.

@@ -80,8 +80,8 @@ jobs:
           game-version: ${{ steps.manifest.outputs.game-version }}
           additional-dependencies: |
             {
-              "BSIPA": "^4.3.6",
-              "SiraUtil": "^3.2.0"
+              "BSIPA": "^4.3.8",
+              "SiraUtil": "^3.5.1"
             }
 
       - name: Build Release
